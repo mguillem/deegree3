@@ -484,8 +484,7 @@ public class OGCFrontController extends HttpServlet {
                         throw new IOException( msg );
                     }
 
-                    String dummySystemId = "HTTP Post request from " + request.getRemoteAddr() + ":"
-                                           + request.getRemotePort();
+                    String dummySystemId = "HTTP Post request";
                     XMLStreamReader xmlStream = XMLInputFactoryUtils.newSafeInstance().createXMLStreamReader( dummySystemId,
                                                                                                               requestInputStream );
                     // skip to start tag of root element
